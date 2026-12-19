@@ -4,6 +4,9 @@ lemansultimate.com
 epicgames.dev
 rf2-ui-images-prod.s3.eu-west-1.amazonaws.com
 race-control-paints-prod.s3.amazonaws.com
+cdn.raceos.gg
+steamstatic.com
+s397analytics.es.northeurope.azure.elastic-cloud.com
 188.40.153.0/24
 178.63.121.0/24
 178.63.146.0/24
@@ -13,3 +16,9 @@ race-control-paints-prod.s3.amazonaws.com
 88.211.244.0/24
 23.109.102.0/24
 23.109.112.0/24
+18.239.16.0/21          # CloudFront — cdn.raceos.gg
+199.232.208.0/22        # Fastly (Steam CDN, .211.52)
+199.232.212.0/22        # Fastly (Steam CDN, .215.52)
+63.35.4.72/32           # raceos.gg
+54.76.7.92/32           # raceos.gg (второй IP)
+52.155.221.13/32        # телеметрия, опционально
